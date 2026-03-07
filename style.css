@@ -31,7 +31,7 @@ ul a{
 .head{
     width: 100%;
     height: 500px;
-    background-image: url('../assests/backgroundimage.jpg');
+    background-image: url('./assests/backgroundimage.jpg');
     background-size: cover;
     justify-items:center;
     align-content:center ;
